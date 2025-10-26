@@ -48,3 +48,26 @@ Und nochmal ein wenig präziser:
 **Processing / Verarbeitung** | Arbeitet **seriell** (Schritt-für-Schritt) | Arbeitet **parallel** (gleichzeitig)
 **Design** | Wenige, leistungsstarke Kerne | Sehr viele, aber leistungsärmere Kerne
 **Anwendung** | Weniger, aber komplexe Aufgaben | Viele, aber gleichartige Aufgaben
+
+## Spezifikationen im Vergleich - dediziert vs integriert
+
+Dedizierte GPUs sind als spezialisierte, ausgelagerte Komponente in der Regel natürlich weitaus leistungsstärker als ihre integrierten Kollegen - sofern sie denselben technologischen Stand haben. Das liegt logischerweise vor allem am Größenunterschied der Einheiten - mehr Platz für mehr Leistung. _Anekdote: Es gibt aber auch Ausnahmen für bestimmte Anwendungsfälle. Beispielsweise hat der M1-Prozessor von Apple eine verhältnismäßig äußerst leistungsstarke integrierte GPU._
+
+Hier eine Vergleichstabelle zur **GeForce RTX 5090 (dediziert)** für Desktop-PCs und **Qualcomm Adreno 830 (integriert)** für Smartphone-Prozessoren. Diese Tabelle dient hauptsächlich zur Veranschaulichung. Technische Daten werden an dieser Stelle nicht explizit erklärt.
+
+Spezifikation | **NVIDIA GeForce RTX 5090** | **Qualcomm Adreno 830**
+-- | -- | --
+Kategorie | Dedizierte High-End-Desktop-Grafikkarte | Integrierte mobile GPU
+Architektur | Blackwell (GB202) | Adreno 800 Serie
+Fertigungsprozess | 5 nm | 3 nm
+Shader-Einheiten | 21.760 CUDA Cores | 1.536 Unified Shaders
+Tensor Cores (KI) | 680 (5. Generation) | Keine
+Ray Tracing Cores | 170 (4. Generation) | Keine
+Boost-Takt | ~ 2,41 GHz | ~ 1,1 GHz
+Videospeicher (VRAM) | 32 GB GDDR7 | Nutzt den Systemspeicher (Shared Memory, LPDDR5X)
+Speicherinterface | 512-bit | Abhängig vom SoC (CPU / Board)
+Speicherbandbreite | ca. 1.792 GB/s | Abhängig vom SoC (CPU / Board)
+L2-Cache | 96 MB | 12 MB
+Leistungsaufnahme | 575 W | Sehr gering (Teil des SoC-Budgets)
+Stromversorgung | 1x 16-Pin Stromanschluss | Über den Akku des Geräts (im SoC integriert)
+Anwendungsbereiche | <ul><li>4K/8K-Gaming</li><li>professionelle 3D-Anwendungen</li><li>KI-Entwicklung</li></ul> | <ul><li>Mobile Spiele</li><li>Videowiedergabe</li><li>alltägliche Grafikanforderungen</li></ul>
