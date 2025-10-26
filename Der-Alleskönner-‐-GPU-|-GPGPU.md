@@ -29,10 +29,20 @@ Eine der ersten dedizierten GPUs: **GeForce 256**. Für den Universal **AGP (Acc
 Aktuelle High-End GPU für den Verbrauchermarkt: **GeForce RTX 5090**. Nutzt **PCIe-Slot (Peripheral Component Interconnect Express)** für erheblich mehr Bandbreite als bspw. AGP. Auf dem Bild zu sehen ist die **gesamte GPU**, wie sie verbaut wird und daneben das **PCB (Printed Circuit Board)**. Das **PCB** stellt im Grunde die **gesamte Recheneinheit** dar, das **restliche Konstrukt** drumherum dient lediglich zur **Kühlung** der Komponenten. Die großen Kühlkörper veranschaulichen die hohe Leistungsaufnahme und Rechenkraft moderner GPGPUs.
 
 
-## Unterschied zur CPU
+## Unterschied zwischen CPU & GPU
 
+Was sind die grundlegenden Unterschiede zwischen CPU und GPU, wenn doch beides "Processing-Units" sind und somit Berechnungen ausführen?
 
--- | **CPU** | **GPU**
+Dazu hier eine kleine **Analogie** aus der Küche:
+
+CPU | GPU
+-- | --
+Ein sehr talentierter Chefkoch | Eine ganze Menge an Hilfsköchen
+Arbeitet sequenziell (Schritt für Schritt) komplexe Aufgaben ab | Arbeitet parallel (gleichzeitig) gleichartige Aufgaben ab
+
+Und nochmal ein wenig präziser:
+
+| | **CPU** | **GPU**
 -- | -- | --
 **Funktion** | Allgemeine, **zentrale Einheit** zur Ausführung und Kontrolle von Funktionen | **Spezialisierte Komponente** zur Unterstützung des Systems
 **Processing / Verarbeitung** | Arbeitet **seriell** (Schritt-für-Schritt) | Arbeitet **parallel** (gleichzeitig)
