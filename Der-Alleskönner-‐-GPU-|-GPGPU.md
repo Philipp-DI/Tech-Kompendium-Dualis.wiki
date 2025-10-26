@@ -14,7 +14,7 @@ _Beispiel eines solchen Servers:_
 
 ![Server GPGPUs](https://www.supermicro.com/sites/default/files/content_resources/2024-01/AS-4125GS-TNRT.JPG)
 
-## Entwicklung
+## Technologische Entwicklung
 Wie eingangs erwähnt hat die GPU eine starke Entwicklung vollzogen. Während die **ersten dedizierten GPUs reine 3D-Beschleuniger** waren, leisten **aktuelle GPGPUs** erheblich mehr und verfügen über **zahlreiche, komplexe Funktionen** (z.B. Ray Tracing oder spezielle Tensor-Kerne für "Deep-Learning").
 
 ### Veranschaulichung
@@ -27,3 +27,14 @@ Eine der ersten dedizierten GPUs: **GeForce 256**. Für den Universal **AGP (Acc
 **_GeForce RTX 5090 (2025)_**
 > ![GeForce RTX 5090](https://cdn.wccftech.com/wp-content/uploads/2025/01/Photo-2025-01-09-13-44-33-1-scaled.jpg)
 Aktuelle High-End GPU für den Verbrauchermarkt: **GeForce RTX 5090**. Nutzt **PCIe-Slot (Peripheral Component Interconnect Express)** für erheblich mehr Bandbreite als bspw. AGP. Auf dem Bild zu sehen ist die **gesamte GPU**, wie sie verbaut wird und daneben das **PCB (Printed Circuit Board)**. Das **PCB** stellt im Grunde die **gesamte Recheneinheit** dar, das **restliche Konstrukt** drumherum dient lediglich zur **Kühlung** der Komponenten. Die großen Kühlkörper veranschaulichen die hohe Leistungsaufnahme und Rechenkraft moderner GPGPUs.
+
+
+## Unterschied zur CPU
+
+
+-- | **CPU** | **GPU**
+-- | -- | --
+**Funktion** | Allgemeine, **zentrale Einheit** zur Ausführung und Kontrolle von Funktionen | **Spezialisierte Komponente** zur Unterstützung des Systems
+**Processing / Verarbeitung** | Arbeitet **seriell** (Schritt-für-Schritt) | Arbeitet **parallel** (gleichzeitig)
+**Design** | Wenige, leistungsstarke Kerne | Sehr viele, aber leistungsärmere Kerne
+**Anwendung** | Weniger, aber komplexe Aufgaben | Viele, aber gleichartige Aufgaben
