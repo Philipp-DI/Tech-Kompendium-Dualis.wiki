@@ -18,12 +18,12 @@ _Beispiel eines solchen Servers:_
 Wie eingangs erwähnt hat die GPU eine starke Entwicklung vollzogen. Während die **ersten dedizierten GPUs reine 3D-Beschleuniger** waren, leisten **aktuelle GPGPUs** erheblich mehr und verfügen über **zahlreiche, komplexe Funktionen** (z.B. Ray Tracing oder spezielle Tensor-Kerne für "Deep-Learning").
 
 ### Veranschaulichung
-**_GeForce 256 (1999)_**
 
+**_GeForce 256 (1999)_**
 > ![GeForce256](https://upload.wikimedia.org/wikipedia/commons/e/e1/VisionTek_GeForce_256.jpg)
 Eine der ersten dedizierten GPUs: **GeForce 256**. Für den Universal **AGP (Accelerated Graphics Port)** Slot (veraltet).
 
-**_GeForce RTX 5090 (2025)_**
 
+**_GeForce RTX 5090 (2025)_**
 > ![GeForce RTX 5090](https://cdn.wccftech.com/wp-content/uploads/2025/01/Photo-2025-01-09-13-44-33-1-scaled.jpg)
 Aktuelle High-End GPU für den Verbrauchermarkt: **GeForce RTX 5090**. Nutzt **PCIe-Slot (Peripheral Component Interconnect Express)** für erheblich mehr Bandbreite als bspw. AGP. Auf dem Bild zu sehen ist die **gesamte GPU**, wie sie verbaut wird und daneben das **PCB (Printed Circuit Board)**. Das **PCB** stellt im Grunde die **gesamte Recheneinheit** dar, das **restliche Konstrukt** drumherum dient lediglich zur **Kühlung** der Komponenten. Die großen Kühlkörper veranschaulichen die hohe Leistungsaufnahme und Rechenkraft moderner GPGPUs.
