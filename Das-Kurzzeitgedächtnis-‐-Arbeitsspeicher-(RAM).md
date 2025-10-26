@@ -1,0 +1,2 @@
+# Das Kurzzeitgedächtnis - Arbeitsspeicher (RAM)
+
