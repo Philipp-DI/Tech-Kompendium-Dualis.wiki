@@ -34,3 +34,22 @@ MIPS | RISC | Klassische, "reine" RISC-Architektur; war früher einflussreich. |
 Power | RISC | Fokus auf hohe Parallelität und Multithreading (SMT). | Sehr hohe Rechenleistung für spezialisierte, parallele Workloads. | Sehr teuer, Nischenmarkt, hoher Stromverbrauch. | IBM: POWER10 (High-End-Server); NXP: PowerQUICC (Netzwerkprozessoren)
 SPARC (historisch) | RISC | Offener Standard, für hohe Zuverlässigkeit und Skalierbarkeit konzipiert. | Robustheit, war führend im Server-Bereich. | Weitgehend vom Markt verdrängt, kaum noch Neuentwicklungen. | Oracle/Sun Microsystems: SPARC T-Series (ältere Server)
 RISC-V | RISC | Moderner, offener und lizenzkostenfreier Standard (ISA). | Extrem flexibel, anpassbar, keine Lizenzgebühren, hohe Sicherheit möglich. | Junges Ökosystem, noch begrenzte Verfügbarkeit von High-End-Implementierungen. | SiFive: Performance Series (SoCs); Espressif: ESP32-C3 (IoT-Mikrocontroller)
+
+## Beispiele aus dem Leben
+### Was ist wo verbaut?
+Gerät | CPU | Architektur
+-- | -- | --
+HTC U23 Pro | Snapdragon 7 Gen 1 | ARM
+Redmagic 8 Pro | Snapdragon 8 Gen 2 | ARM
+Desktop PC | Intel Core i5-9600K | x86-64
+Fritzbox 7690 | Miami @ 1100 MHz - ARM Cortex-A53 - CPU-Cores: 4 | ARM
+Lenovo Thinkpad | Intel Core Ultra 5 | x86-64
+Steam Deck | AMD Zen 2 | x86-64
+
+### Typische Anwendungsszenarien
+Gerät/Art | Einsatzbereich | Wichtigste Anforderung | Typische Architektur
+-- | -- | -- | --
+Server | Professioneller Bereich → Rendern, Daten, Hosting, Onlineservices, LLMs | Hohe Rechenleistung, Multi-Core, große Caches | x86-64 (CISC), Power (RISC), ARM (RISC) → Ampere: Altra
+Desktop PC | Privater & professioneller Bereich → Videos(piele), Internetsurfing, Kreativ- & Officeanwendungen | Leistung für Anwendungen, Kompatibilität | x86-64 (CISC)
+Smartphone | Privater Bereich → Überwiegend zum Medienkonsum | Energieeffizienz, hohe Performance pro Watt | ARM (RISC)
+IoT-Sensor | Alle Bereiche → WiFi-fähige Endgeräte | Sehr geringer Stromverbrauch, kleine Chipfläche, kostengünstig | ARM, MIPS, RISC-V (RISC)
