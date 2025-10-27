@@ -16,6 +16,6 @@ Einige Inhalte (i.d.R. Tabellen) wurden direkt übernommen und wurden nach beste
 6. Das Nervensystem - Bussystem
 7. Nochmal zusammengefasst (Quick Overview)
 8. High-End-Workstation vs Office-PC
-9. Glossar
+9. Glossar der Abkürzungen
 
 
