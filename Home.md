@@ -11,6 +11,8 @@ Willkommen im Tech-Kompendium-Dualis von Team Grundwerk!
 4. Das Langzeitgedächtnis - Festspeicher
 5. Protokolle & Ausfallsicherheit (RAID)
 6. Das Nervensystem - Bussystem
-7. Workstation vs Office-PC
+7. Nochmal zusammengefasst (Quick Overview)
+8. High-End-Workstation vs Office-PC
+9. Glossar
 
 
