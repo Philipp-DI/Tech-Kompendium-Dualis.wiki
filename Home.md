@@ -9,8 +9,8 @@ Willkommen im Tech-Kompendium-Dualis von Team Grundwerk!
 2. Der Alleskönner - GPU | GPGPU
 3. Das Kurzzeitgedächtnis - Arbeitsspeicher (RAM)
 4. Das Langzeitgedächtnis - Festspeicher
-5. Die Daten-Sprache
-6. Das Nervensystem - Busse
+5. Protokolle & Ausfallsicherheit (RAID)
+6. Das Nervensystem - Bussystem
 7. Workstation vs Office-PC
 
 
