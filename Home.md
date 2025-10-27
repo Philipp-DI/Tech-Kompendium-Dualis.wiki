@@ -5,7 +5,7 @@ Willkommen im Tech-Kompendium-Dualis von Team Grundwerk!
 
 # Inhalt
 
-1. [Das Gehirn - CPU](https://github.com/Philipp-DI/Tech-Kompendium-Dualis/wiki/Das-Gehirn-%E2%80%90-CPU)
+1. Das Gehirn - CPU
 2. Der Alleskönner - GPU | GPGPU
 3. Das Kurzzeitgedächtnis - Arbeitsspeicher (RAM)
 4. Das Langzeitgedächtnis - Festspeicher
